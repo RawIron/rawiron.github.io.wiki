@@ -36,6 +36,8 @@ https://vi.stackexchange.com/questions/4056/is-there-an-easy-way-to-close-a-scra
 ```
 ctrl-w-z
 :pc[lose]
+
+nnoremap <leader>pc :pclose<CR>
 ```
 
 ### quickfix window
