@@ -1,11 +1,11 @@
-### Create
+### create
 
 new in a vertical split
 ```
 :vnew
 ```
 
-### Open
+### open
 
 ```
 :open
@@ -28,8 +28,10 @@ use plugin ctrlP
 ctrl-p
 ```
 
+### buffer list
 ```
 " list of open buffers in wildmenu
+" jump to buffer
 :b <TAB>
 
 " list of open buffers
@@ -37,14 +39,6 @@ ctrl-p
 
 " show buffer list
 :buffers!
-
-" jump to buffer N
-N <ctrl-^>
-```
-
-```
-" jump to buffer
-:b <Tab>
 
 " jump to buffer N directly
 N <ctrl-^>
