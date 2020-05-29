@@ -165,21 +165,3 @@ nnoremap <leader>oe :Errors<CR>
 " close
 nnoremap <leader>ce :SyntasticReset<CR>
 ```
-
-# Execute the Code
-
-Python, PHP, Ruby
-C, D, C++
-Elixir
-
-## build
-```
-:make
-set makeprg
-```
-
-## run
-
-### program
-
-### tests
