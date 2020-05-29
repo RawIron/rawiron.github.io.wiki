@@ -19,7 +19,11 @@ taglist
 
 " key map intelliJ
 nnoremap <c-b> :YcmCompleter GoTo<CR> 
-nnoremap <c-s-b> :YcmCompleter GoToDefinition<CR> 
+nnoremap <c-s-b> :YcmCompleter GoToDefinition<CR>
+nnoremap <c-a-b> :YcmCompleter GoToDeclaration<CR>
+
+nnoremap <leader>dj :YcmCompleter GoToDefinition<CR>
+nnoremap <leader>dcj :YcmCompleter GoToDeclaration<CR>
 ```
 
 ### jump to next or previous error
@@ -28,12 +32,13 @@ in the list of all errors detected by *syntastic* in the source
 " jumps in the location list of the current window
 :lprevious
 :lnext
-```
 
-```
 " jumps in quickfix window
 :cprevious
 :cnext
+
+# open a new window and jump to error there
+ctrl-W_<enter>
 ```
 
 ### select surrounding block
@@ -49,6 +54,12 @@ curly braces **{}** as pattern
 ```
 [[
 ]]
+```
+
+might be a feature of tagbar or ctags
+```
+[m
+]m
 ```
 
 workaround in case the above does not work
@@ -84,39 +95,7 @@ g,
 <ctrl-t>
 ```
 
-### jump to definition, declaration
-```
-nnoremap <c-b> :YcmCompleter GoTo<CR>
-nnoremap <c-s-b> :YcmCompleter GoToDefinition<CR>
-nnoremap <c-a-b> :YcmCompleter GoToDeclaration<CR>
-
-nnoremap <leader>dj :YcmCompleter GoToDefinition<CR>
-nnoremap <leader>dcj :YcmCompleter GoToDeclaration<CR>
-```
-
 ### show call hierarchy
-
-### jump to next or previous error
-in the list of all errors detected by *syntastic* in the source
-```
-# location list window
-lprevious
-lnext
-
-# quickfix window
-cprevious
-cnext
-
-# open a new window and jump to error there
-ctrl-W_<enter>
-```
-
-### move to next or previous method
-might be a feature of tagbar or ctags
-```
-[m
-]m
-```
 
 ### highlight lines
 Use v to get into visual mode.
