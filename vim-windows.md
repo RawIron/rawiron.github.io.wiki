@@ -33,17 +33,15 @@ ctrl-a-x
 
 ## tool windows
 
-### open and close tool windows
+### scratch window
 
-* scratch window
-
-* preview window
+### preview window
 ```
 ctrl-w-z
 :pc[lose]
 ```
 
-* quickfix window
+### quickfix window
 ```
 :ccl[ose]
 :cope[n]
@@ -53,13 +51,14 @@ nnoremap <leader>cc :cclose<CR>
 nnoremap <leader>co :copen<CR>
 ```
 
-* help window
+### help window
 ```
 nnoremap <leader>h :help
 nnoremap <leader>hc :helpclose<CR>
 ```
 
-* errors window
+### errors window
+
 tool window which lists all the errors reported by *syntastic*
 ```
 " open
@@ -68,7 +67,7 @@ nnoremap <leader>eo :Errors<CR>
 nnoremap <leader>ec :SyntasticReset<CR>
 ```
 
-### commands: tagbar tool window
+### tagbar plugin window
 ```
 nnoremap <leader>t :TagbarOpenAutoClose<CR>
 nnoremap <leader>tc :TagbarClose<CR>
