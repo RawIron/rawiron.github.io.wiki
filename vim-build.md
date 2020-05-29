@@ -1,14 +1,3 @@
-## Files and Buffers
-```
-:vnew
-```
-
-```
-:open
-ctrl-p
-```
-
-
 # Execute the Code
 
 ## build
