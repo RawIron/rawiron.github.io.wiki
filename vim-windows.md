@@ -60,9 +60,7 @@ nnoremap <leader>hc :helpclose<CR>
 
 tool window which lists all the errors reported by *syntastic*
 ```
-" open
 nnoremap <leader>eo :Errors<CR>
-" close
 nnoremap <leader>ec :SyntasticReset<CR>
 ```
 
