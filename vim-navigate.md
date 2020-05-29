@@ -36,9 +36,15 @@ in the list of all errors detected by *syntastic* in the source
 :lprevious
 :lnext
 
+nnoremap <leader>lp :lprevious<CR>
+nnoremap <leader>ln :lnext<CR>
+
 " jumps in quickfix window
 :cprevious
 :cnext
+
+nnoremap <leader>cp :cprevious<CR>
+nnoremap <leader>cn :cnext<CR>
 
 # open a new window and jump to error there
 ctrl-W_<enter>
