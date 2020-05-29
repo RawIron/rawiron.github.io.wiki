@@ -72,31 +72,30 @@ collapse or expand all
 
 # windows
 
-* tool windows: scratch, preview, quickfix, help, loclist, errors
-* editor windows (buffers?)
-* plugin windows: tagbar, nerdtree
-
 ```
 :PluginUpdate
 ```
 
-## windows, buffers
-configure
+### configure
 ```
 " visual autocomplete for command menu
 set wildmenu
+
 " jump to first open window that contains buffer
 set switchbuf+=useopen
 ```
+
 ### manage windows, buffers
 ```
 " list of open buffers in wildmenu
-:b <TAB> 
+:b <TAB>
+
 " list of open buffers
 :b <ctrl-d> 
 
 " show buffer list
 :buffers!
+
 " jump to buffer N
 N <ctrl-^>
 ```
