@@ -87,7 +87,6 @@ g;
 " next 
 g,
 ```
-## navigate code
 
 ### jump to tag
 ```
@@ -96,29 +95,3 @@ g,
 ```
 
 ### show call hierarchy
-
-### highlight lines
-Use v to get into visual mode.
-```
-<shift-v> will highlight the entire line.
-<ctrl-v> will take you into visual block mode so you can highlight columns.
-```
-
-### cursor position history movements
-```
-<ctrl-i> previous
-<ctrl-o> next
-```
-
-## edit the code
-move line under the cursor to the top,bottom,center of window
-```
-zt
-zb
-z.
-```
-
-redo a change
-```
-<ctrl-r>
-```
