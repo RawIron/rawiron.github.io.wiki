@@ -16,6 +16,7 @@ use _tags_
 <ctrl-t>
 ```
 use YouCompleteMe plugin
+```
 " ycm
 :YcmCompleter GoToDefinition
 
