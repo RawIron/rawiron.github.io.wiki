@@ -9,19 +9,6 @@ ctrl-p
 ```
 
 
-# Work on the code
-
-## search
-```
-:Ack 
-<leader>a
-```
-
-turn off search highlight
-```
-nnoremap <leader><space> :nohlsearch<CR>
-```
-
 # Execute the Code
 
 ## build
