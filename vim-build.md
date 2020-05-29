@@ -1,6 +1,9 @@
-# Execute the Code
-
 ## build
+Python, PHP, Ruby
+C, D, C++
+Go
+Elixir
+Haskell
 ```
 :make
 set makeprg
@@ -24,20 +27,3 @@ vim.wikia.com/wiki/VimTip609
 
 ### single test
 
-# Execute the Code
-
-Python, PHP, Ruby
-C, D, C++
-Elixir
-
-## build
-```
-:make
-set makeprg
-```
-
-## run
-
-### program
-
-### tests
