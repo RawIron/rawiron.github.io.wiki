@@ -4,7 +4,17 @@
 * editor windows (buffers?)
 * plugin windows: tagbar, nerdtree
 
-resize all windows to equal size
+### configure
+```
+" visual autocomplete for command menu
+set wildmenu
+
+" jump to first open window that contains buffer
+set switchbuf+=useopen
+```
+
+### resize
+all windows to equal size
 ```
 ctrl-w-=
 ```
@@ -70,22 +80,7 @@ collapse or expand all
 =
 ```
 
-# windows
-
-```
-:PluginUpdate
-```
-
-### configure
-```
-" visual autocomplete for command menu
-set wildmenu
-
-" jump to first open window that contains buffer
-set switchbuf+=useopen
-```
-
-### manage windows, buffers
+## buffers
 ```
 " list of open buffers in wildmenu
 :b <TAB>
@@ -106,11 +101,6 @@ N <ctrl-^>
 
 " jump to buffer N directly
 N <ctrl-^>
-
-" make window equal size
-<ctrl-w>=
-
-" maximize window
 ```
 
 ### open
@@ -124,43 +114,4 @@ N <ctrl-^>
 
 " open file in a vertical split
 :vsp =filename=
-```
-
-## tool windows
-
-### open, close and jump: tool windows
-
-* scratch window
-
-
-* preview window
-```
-<ctrl-w-z>
-:pc[lose]
-```
-
-* quickfix window
-```
-:ccl[ose]
-:cope[n]
-
-nnoremap <ctrl-w-q> :ccl<CR>
-nnoremap <leader>cq :cclose<CR>
-nnoremap <leader>oq :copen<CR>
-```
-
-* help window
-```
-nnoremap <leader>h :help
-nnoremap <leader>ch :helpclose<CR>
-```
-
-* errors window
-tool window which lists all the errors reported by *syntastic*
-
-```
-" open
-nnoremap <leader>oe :Errors<CR>
-" close
-nnoremap <leader>ce :SyntasticReset<CR>
 ```
