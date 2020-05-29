@@ -166,24 +166,6 @@ nnoremap <leader>oe :Errors<CR>
 nnoremap <leader>ce :SyntasticReset<CR>
 ```
 
-# Work on the code
-
-## search within files
-
-results are in the quickfix buffer
-
-```
-" Ack plugin
-:Ack
-
-nnoremap <leader>a ":Ack "
-```
-
-turn off search highlight
-```
-nnoremap <leader><space> :nohlsearch<CR>
-```
-
 # Execute the Code
 
 Python, PHP, Ruby
