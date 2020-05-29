@@ -11,6 +11,18 @@ new in a vertical split
 :open
 ```
 
+```
+" search for file
+:find <Tab>
+:find <ctrl-d>
+
+" open buffer in vertical split
+:vsb
+
+" open file in a vertical split
+:vsp =filename=
+```
+
 use plugin ctrlP
 ```
 ctrl-p
@@ -36,17 +48,4 @@ N <ctrl-^>
 
 " jump to buffer N directly
 N <ctrl-^>
-```
-
-### open
-```
-" search for file
-:find <Tab>
-:find <ctrl-d>
-
-" open buffer in vertical split
-:vsb
-
-" open file in a vertical split
-:vsp =filename=
 ```
