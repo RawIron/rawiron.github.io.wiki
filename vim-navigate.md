@@ -8,12 +8,14 @@ taglist
 
 ### jump to definition, declaration
 
+use _tags_
 ```
 " jump to tag under cursor
 <ctrl-]>
 " previous tag
 <ctrl-t>
-
+```
+use YouCompleteMe plugin
 " ycm
 :YcmCompleter GoToDefinition
 
@@ -62,7 +64,7 @@ might be a feature of tagbar or ctags
 ]m
 ```
 
-workaround in case the above does not work
+use _tagbar_ plugin
 ```
 " jump to tagbar
 " one line down = next method
@@ -86,12 +88,6 @@ k
 g;
 " next 
 g,
-```
-
-### jump to tag
-```
-<ctrl-]>
-<ctrl-t>
 ```
 
 ### show call hierarchy
