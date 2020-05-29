@@ -31,9 +31,8 @@ ctrl-a-x
 
 ## tool windows
 
-### scratch window
-
-### preview window
+### preview window (scratch window)
+https://vi.stackexchange.com/questions/4056/is-there-an-easy-way-to-close-a-scratch-buffer-preview-window
 ```
 ctrl-w-z
 :pc[lose]
