@@ -5,7 +5,7 @@ it is a predicate and a block of statements
 if <predicate> <block>
 ```
 
-### _if_ as a function which has a predicate and a function as parameters
+### as a function which has a predicate and a function as parameters
 
 as an example use this _if_ statement:
 ```
@@ -16,7 +16,7 @@ if(sufficientFunds) { funds -= withdraw }
 
 replace the block of statements with an anonymous function
 ```
-scope = {
+myScope = {
   funds = 20
   withdraw = 12
 }
@@ -24,9 +24,16 @@ if(sufficientFunds) { &scope => scope.funds -= scope.withdraw }
 ```
 
 ```
-scope = {
+myScope = {
   funds = 20
   withdraw(amount) { funds -= amount }
 }
-if(sufficientFunds) { &scope => scope.withdraw(12) }
+if(sufficientFund) { &scope => scope.withdraw(12) }
+```
+
+implementation of the _if_ function:
+```
+def if(myScope, predicate){func}:
+  when(predicate) = func(myScope)
+  otherwise = myScope
 ```
