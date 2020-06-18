@@ -1,4 +1,5 @@
-_closed_ blocks are not very useful
+* _closed_ blocks are not very useful
+* needed is a way to pass arguments to the block
 ```
 { 2 + 3 }
 { 5 + 6 }
@@ -10,7 +11,7 @@ _closed_ blocks are not very useful
 }
 ```
 
-needed is a way to pass arguments to the block
+### sync
 * pass all arguments
 * return result after the end of block was reached
 ```
@@ -28,6 +29,33 @@ b     -> [2,3]
  c  <- [5]
 ```
 
+* there can be many blocks
+* always exactly one block is _active_
+```
+    [a,b]
+    block_1
+    {
+      a+b
+    }
+[a+b]
+
+
+   [a]
+   block_2
+   {
+     -a
+   }
+[-a]
+
+
+(a1,b1) -> [2,4]block_1
+  c1    <- [5]block_1
+             ...
+  a2    -> [3]block_2
+  c2    -> [-3]block_2
+```
+
+### co-routines, async
 * return result while the block is still _active_
 ```
 (a,b) -> [2,4]
@@ -40,7 +68,7 @@ b     -> [2,3]
         []
 ```
 
-* there can be many blocks
+* there can be many _active_ blocks
 ```
     [a,b]
     block_1
