@@ -98,7 +98,14 @@ b     -> [2,3]
   c1    <- []block_1
 ```
 
-### blocks with a scope
+### stashes
+* a block is an aggregate of statements
+* a stash is an aggregate of data
+```
+|9, "brave"|
+```
+
+* attach a stash to a block
 ```
   |9,"brave"|
   [4]
@@ -106,4 +113,11 @@ b     -> [2,3]
   }
  []
 ```
+
+* pass a stash into a block
+``` 
+  [|9,"brave"|, 4]
+  {
+  }
+ []
 ```
