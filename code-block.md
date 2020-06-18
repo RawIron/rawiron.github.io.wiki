@@ -97,3 +97,13 @@ b     -> [2,3]
   c2    <- [-3]block_2
   c1    <- []block_1
 ```
+
+### blocks with a scope
+```
+  |9,"brave"|
+  [4]
+  {
+  }
+ []
+```
+```
