@@ -49,10 +49,10 @@ b     -> [2,3]
 
 
 (a1,b1) -> [2,4]block_1
-  c1    <- [5]block_1
+  c1    <- [5]
              ...
   a2    -> [3]block_2
-  c2    -> [-3]block_2
+  c2    <- [-3]
 ```
 
 ### co-routines, async
@@ -94,6 +94,6 @@ b     -> [2,3]
              ...
   a2    -> [3]block_2
   c1    <- [3]block_1
-  c2    -> [-3]block_2
+  c2    <- [-3]block_2
   c1    <- []block_1
 ```
