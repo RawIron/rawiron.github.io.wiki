@@ -11,16 +11,16 @@ _closed_ blocks are not very useful
 ```
 
 needed is a way to pass arguments to the block
-pass all arguments
-return result after the end of block was reached
+* pass all arguments
+* return result after the end of block was reached
 ```
 (a,b) -> [2,3]
          { a + b }
  c  <- [5]
 ```
 
-pass arguments one at a time
-return result after the end of block was reached
+* pass arguments one at a time
+* return result after the end of block was reached
 ```
 a     -> [2,_]
 b     -> [2,3]
@@ -28,7 +28,7 @@ b     -> [2,3]
  c  <- [5]
 ```
 
-return result while the block is still _active_
+* return result while the block is still _active_
 ```
 (a,b) -> [2,4]
          { 
@@ -40,7 +40,7 @@ return result while the block is still _active_
         []
 ```
 
-there can be many blocks
+* there can be many blocks
 ```
     [a,b]
     block_1
