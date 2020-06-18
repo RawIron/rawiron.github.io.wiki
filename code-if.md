@@ -3,7 +3,7 @@ it is a predicate and a block of statements
 if <predicate> <block>
 ```
 
-### as a function which has a predicate and a function as parameters
+### as a function which has (predicate, function) as parameters
 
 as an example here is an _if_ statement:
 ```
