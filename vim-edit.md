@@ -33,3 +33,15 @@ redo a change
 ```
 <ctrl-r>
 ```
+
+repeat last colon command
+```
+@:
+@@
+```
+
+clipboard register
+```
+"+p
+"+yy
+```
