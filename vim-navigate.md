@@ -30,6 +30,8 @@ nnoremap <leader>dcj :YcmCompleter GoToDeclaration<CR>
 ```
 
 ### jump to next or previous error
+
+#### location list
 in the list of all errors detected by *syntastic* in the source
 ```
 " jumps in the location list of the current window
@@ -38,7 +40,10 @@ in the list of all errors detected by *syntastic* in the source
 
 nnoremap <leader>lp :lprevious<CR>
 nnoremap <leader>ln :lnext<CR>
+```
 
+#### Quickfix
+```
 " jumps in quickfix window
 :cprevious
 :cnext
