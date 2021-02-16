@@ -24,6 +24,13 @@ g;
 g,
 ```
 
+marks
+```
+m{a-zA-Z}
+'{a-zA-Z}
+`{a-zA-Z}
+```
+
 move line under the cursor to the top,bottom,center of window
 ```
 zt
