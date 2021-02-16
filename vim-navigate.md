@@ -1,10 +1,10 @@
 ## navigate code
 
-_llist_
-_clist_ 
-changelist
-jumplist
-taglist
+* _llist_
+* _clist_ 
+* changelist
+* jumplist
+* taglist
 
 ### jump to definition, declaration
 
