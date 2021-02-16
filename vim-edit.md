@@ -6,13 +6,15 @@ Use v to get into visual mode.
 <ctrl-v> will take you into visual block mode so you can highlight columns.
 ```
 
-### cursor position history movements
+### cursor movement
+
+#### cursor position history movements
 ```
 <ctrl-i> previous
 <ctrl-o> next
 ```
 
-### change list history movement
+#### change list history movement
 ```
 :changes
 
@@ -29,6 +31,8 @@ zb
 z.
 ```
 
+### manipulations
+
 redo a change
 ```
 <ctrl-r>
@@ -40,8 +44,13 @@ repeat last colon command
 @@
 ```
 
+### registers
+
 clipboard register
 ```
+paste register "+
 "+p
+
+yank line into register "+
 "+yy
 ```
