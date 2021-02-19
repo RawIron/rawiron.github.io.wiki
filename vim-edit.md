@@ -55,11 +55,15 @@ repeat last colon command
 
 ### registers
 
-clipboard register
+choose a register with _"_
+
+There are several special registers.
+
+clipboard register is _+_
 ```
-paste register "+
+paste register +
 "+p
 
-yank line into register "+
+yank line into register +
 "+yy
 ```
