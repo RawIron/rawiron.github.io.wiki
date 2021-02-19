@@ -1,21 +1,33 @@
 ## build
-Python, PHP, Ruby
-C, D, C++
-Go
-Elixir
-Haskell
+
+Each project might have a different build configuration.
+The configuration for a build should be saved inside the project root folder.
+
+_vim_ is foremost a powerful text editor.
+IDEs like _VS Code_ or _Eclipse_ integrate very well with build systems.
+
+* Python, PHP, Ruby
+* C, C++
+* D
+* Go
+* Elixir
+* Haskell
+
 ```
 :make
-set makeprg
+:set makeprg=mvn
+:echo makeprg
 ```
 
 ## run
+* name of a executable
+* name of a file which contains _main_
 
 ### module
 
-### single function
+### highlighted lines, block
+plugin _vim-slime_ transfers selection to a REPL running in _tmux_
 
-### highlighted lines
 what about buffers?
 	highlight the text, send to a buffer, execute python on the buffer’s content
 
@@ -23,7 +35,13 @@ http://stackoverflow.com/questions/1533565/how-to-get-visually-selected-text-in-
 http://vim.wikia.com/wiki/Evaluate_current_line_using_Python
 vim.wikia.com/wiki/VimTip609
 
+#### single function
+* select the function block
+* run the selected block
+```
+```
+
 ### tests
 
-### single test
+#### single test
 
