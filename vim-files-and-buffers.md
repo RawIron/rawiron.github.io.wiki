@@ -43,3 +43,10 @@ ctrl-p
 " jump to buffer N directly
 N <ctrl-^>
 ```
+
+### FileType
+show the FileType
+```
+:set filetype?
+:set ft?
+```
