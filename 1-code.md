@@ -21,9 +21,19 @@ input_bytestream  -> {
 result_bytestream <- }
 ```
 
+The _callee_ remembers the 330 points.
 ```
  caller    callee
-9  -> {
-         algorithm
-12 <- }
+10  -> {
+         have 330 points
+         total is 340 points
+340 <- }
+```
+Or the _callee_ has no memories.
+```
+ caller    callee
+330, 10  -> {
+              have 330 points, gained 10 points
+              total is 340 points
+340      <- }
 ```
