@@ -47,9 +47,15 @@ redo a change
 <ctrl-r>
 ```
 
-repeat last colon command
+repeat
 ```
+" last change
+.
+
+" last ex command
 @:
+
+" last register
 @@
 ```
 
