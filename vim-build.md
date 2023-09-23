@@ -19,7 +19,7 @@ IDEs like _VS Code_ or _Eclipse_ integrate very well with build systems.
 ```
 :make
 :set makeprg=mvn
-:echo makeprg
+:set makeprg?
 ```
 
 ## run
