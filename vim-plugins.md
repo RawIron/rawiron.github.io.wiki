@@ -1,1 +1,5 @@
-update plugins
+## manage plugins
+
+```
+:PluginUpdate
+```
